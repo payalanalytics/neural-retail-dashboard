@@ -17,7 +17,7 @@ from pathlib import Path
 import json
 import os
 
-DATA_PATH = Path("DATA/RAW/online_retail.xlsx")
+DATA_PATH = Path("data/raw/online_retail.xlsx")
 
 st.set_page_config(page_title="NeuralRetail Dashboard", page_icon="📈", layout="wide", initial_sidebar_state="expanded")
 
